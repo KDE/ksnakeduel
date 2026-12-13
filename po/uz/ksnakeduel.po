@@ -1,0 +1,353 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ksnakeduel\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-12-12 14:00+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gameTypeGroup)
+#: general.ui:32
+#, kde-format
+msgid "Game Type"
+msgstr "Öyin turi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_GameType)
+#: general.ui:39
+#, kde-format
+msgid "KSnakeDuel: Player vs Computer"
+msgstr "KSnakeDuel: Öyinçi kompyuterga qarşi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_GameType)
+#: general.ui:44
+#, kde-format
+msgid "KSnakeDuel: Player vs Player"
+msgstr "KSnakeDuel: Öyinçi öyinçiga qarşi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_GameType)
+#: general.ui:49
+#, kde-format
+msgid "KSnake mode: Single player"
+msgstr "KSnake rejimi: Yakka öyinçi"
+
+#. i18n: ectx: property (text), widget (QLabel, gameTypeLabel)
+#: general.ui:57
+#, kde-format
+msgid "Game type:"
+msgstr "Öyin turi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, behaviorGroup)
+#: general.ui:70
+#, kde-format
+msgid "Behavior"
+msgstr "Xatti-harakat"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AcceleratorBlocked)
+#: general.ui:76
+#, kde-format
+msgid "&Disable acceleration"
+msgstr "&Tezlatişni öçiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, playerNamesGroup)
+#: general.ui:86
+#, kde-format
+msgid "Player Names"
+msgstr "Öyinçi ismlari"
+
+#. i18n: ectx: property (text), widget (QLabel, namePlayer1Label)
+#: general.ui:98
+#, kde-format
+msgid "Right player / KSnake mode:"
+msgstr "Öng öyinçi / KSnake rejimi:"
+
+#. i18n: ectx: property (text), widget (QLabel, namePlayer2Label)
+#: general.ui:108
+#, kde-format
+msgid "Left player:"
+msgstr "Çap öyinçi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gameOptionsGroup)
+#: general.ui:121
+#, kde-format
+msgid "Game Options"
+msgstr "Öyin parametrlari"
+
+#. i18n: ectx: property (text), widget (QLabel, roundsLabel)
+#: general.ui:127
+#, kde-format
+msgid "Rounds to win:"
+msgstr "Ğalaba uçun raundlar:"
+
+#. i18n: ectx: label, entry (Theme), group (General)
+#: ksnakeduel.kcfg:9
+#, kde-format
+msgid "The graphical theme to be used."
+msgstr "Foydalaniladigan grafik mavzu."
+
+#. i18n: ectx: label, entry (AcceleratorBlocked), group (Game)
+#: ksnakeduel.kcfg:15
+#, kde-format
+msgid "Whether to disable acceleration."
+msgstr "Tezlatişni öçiriş kerakmi."
+
+#. i18n: ectx: label, entry (NamePlayer1), group (Game)
+#: ksnakeduel.kcfg:19
+#, kde-format
+msgid "The name of player 1."
+msgstr "1-öyinçining ismi."
+
+#. i18n: ectx: label, entry (NamePlayer2), group (Game)
+#: ksnakeduel.kcfg:22
+#, kde-format
+msgid "The name of player 2."
+msgstr "2-öyinçining ismi."
+
+#. i18n: ectx: label, entry, group (Game)
+#: ksnakeduel.kcfg:25
+#, kde-format
+msgid "Type of the game"
+msgstr "Öyin turi"
+
+#. i18n: ectx: label, entry, group (Game)
+#: ksnakeduel.kcfg:34
+#, kde-format
+msgid "Rounds"
+msgstr "Raundlar"
+
+#: ktron.cpp:64
+#, kde-format
+msgctxt "@action"
+msgid "Right Player / KSnake mode: Up"
+msgstr "Öng öyinçi / KSnake rejimi: Yuqoriga"
+
+#: ktron.cpp:70
+#, kde-format
+msgctxt "@action"
+msgid "Right Player / KSnake mode: Down"
+msgstr "Öng öyinçi / KSnake rejimi: Pastga"
+
+#: ktron.cpp:76
+#, kde-format
+msgctxt "@action"
+msgid "Right Player / KSnake mode: Right"
+msgstr "Öng öyinçi / KSnake rejimi: Öngga"
+
+#: ktron.cpp:82
+#, kde-format
+msgctxt "@action"
+msgid "Right Player / KSnake mode: Left"
+msgstr "Öng öyinçi / KSnake rejimi: Çapga"
+
+#: ktron.cpp:88
+#, kde-format
+msgctxt "@action"
+msgid "Right Player: Accelerator"
+msgstr "Öng öyinçi: Tezlatgiç"
+
+#: ktron.cpp:94
+#, kde-format
+msgctxt "@action"
+msgid "Left Player: Up"
+msgstr "Çap öyinçi: Yuqoriga"
+
+#: ktron.cpp:100
+#, kde-format
+msgctxt "@action"
+msgid "Left Player: Down"
+msgstr "Çap öyinçi: Pastga"
+
+#: ktron.cpp:106
+#, kde-format
+msgctxt "@action"
+msgid "Left Player: Right"
+msgstr "Çap öyinçi: Öngga"
+
+#: ktron.cpp:112
+#, kde-format
+msgctxt "@action"
+msgid "Left Player: Left"
+msgstr "Çap öyinçi: Çapga"
+
+#: ktron.cpp:118
+#, kde-format
+msgctxt "@action"
+msgid "Left Player: Accelerator"
+msgstr "Çap öyinçi: Tezlatgiç"
+
+#: ktron.cpp:162
+#, kde-format
+msgid "Failed to load \"%1\" theme. Please check your installation."
+msgstr "«%1» mavzusini yuklab bölmadi. Iltimos, örnatilişini tekşiring."
+
+#: ktron.cpp:181
+#, kde-format
+msgid "%1 has won!"
+msgstr "%1 ğalaba qozondi!"
+
+#: ktron.cpp:184 tron.cpp:323
+#, kde-format
+msgid "Game paused"
+msgstr "Öyin pauza qilindi"
+
+#: ktron.cpp:253
+#, kde-format
+msgctxt "@label"
+msgid "Player name:"
+msgstr "Öyinçi ismi:"
+
+#: ktron.cpp:254
+#, kde-format
+msgctxt "@label"
+msgid "Opponent:"
+msgstr "Raqib:"
+
+#: ktron.cpp:257
+#, kde-format
+msgctxt "@label"
+msgid "Right player:"
+msgstr "Öng öyinçi:"
+
+#: ktron.cpp:258
+#, kde-format
+msgctxt "@label"
+msgid "Left player:"
+msgstr "Çap öyinçi:"
+
+#: ktron.cpp:262
+#, kde-format
+msgctxt "@title:tab"
+msgid "General"
+msgstr "Umumiy"
+
+#: ktron.cpp:263
+#, kde-format
+msgctxt "@title:tab"
+msgid "Theme"
+msgstr "Mavzu"
+
+#: main.cpp:51 player.cpp:82
+#, kde-format
+msgid "KSnakeDuel"
+msgstr "KSnakeDuel"
+
+#: main.cpp:53
+#, kde-format
+msgid "A race in hyperspace"
+msgstr "Giperfazodagi poyga"
+
+#: main.cpp:55
+#, kde-format
+msgid ""
+"(c) 1998-2000, Matthias Kiefer\n"
+"(c) 2005, Benjamin Meyer\n"
+"(c) 2008-2009, Stas Verberkt\n"
+"\n"
+"Parts of the algorithms for the computer player are from\n"
+"xtron-1.1 by Rhett D. Jacobs <rhett@hotel.canberra.edu.au>"
+msgstr ""
+"(c) 1998-2000, Matthias Kiefer\n"
+"(c) 2005, Benjamin Meyer\n"
+"(c) 2008-2009, Stas Verberkt\n"
+"\n"
+"Kompyuter öyinçisi algoritmlarining bir qismi Rhett D. Jacobs <rhett@hotel."
+"canberra.edu.au> ning\n"
+"xtron-1.1 dasturidan olingan"
+
+#: main.cpp:63
+#, kde-format
+msgid "Matthias Kiefer"
+msgstr "Matthias Kiefer"
+
+#: main.cpp:63
+#, kde-format
+msgid "Original author"
+msgstr "Asl muallif"
+
+#: main.cpp:64
+#, kde-format
+msgid "Benjamin Meyer"
+msgstr "Benjamin Meyer"
+
+#: main.cpp:64
+#, kde-format
+msgid "Various improvements"
+msgstr "Turli yaxşilanişlar"
+
+#: main.cpp:65
+#, kde-format
+msgid "Stas Verberkt"
+msgstr "Stas Verberkt"
+
+#: main.cpp:65
+#, kde-format
+msgid "KDE 4 Port, interface revision and KSnake mode"
+msgstr "KDE 4 ga ötkaziş, interfeysni qayta köriş va KSnake rejimi"
+
+#: main.cpp:73
+#, kde-format
+msgid "Start in KSnake mode"
+msgstr "KSnake rejimida boşlaş"
+
+#: player.cpp:103
+#, kde-format
+msgid "Player %1"
+msgstr "%1-öyinçi"
+
+#: tron.cpp:343
+#, kde-format
+msgid "%1 has won versus %2 with %4 versus %3 point!"
+msgid_plural "%1 has won versus %2 with %4 versus %3 points!"
+msgstr[0] "%1 %2 ga qarşi %3 ga %4 ball bilan ğalaba qozondi!"
+msgstr[1] "%1 %2 ga qarşi %3 ga %4 ball bilan ğalaba qozondi!"
+
+#: tron.cpp:354
+#, kde-format
+msgctxt "%2 = 'x points' [player %1], %4 = 'x points' [player %3]"
+msgid "%1 (%2) versus %3 (%4)"
+msgstr "%1 (%2) %3 (%4) ga qarşi"
+
+#: tron.cpp:355 tron.cpp:356
+#, kde-format
+msgid "%1 point"
+msgid_plural "%1 points"
+msgstr[0] "%1 ball"
+msgstr[1] "%1 ball"
+
+#: tron.cpp:364
+#, kde-format
+msgid "The game ended with 1 point."
+msgid_plural "The game ended with %1 points."
+msgstr[0] "Öyin 1 ball bilan yakunlandi."
+msgstr[1] "Öyin %1 ball bilan yakunlandi."
+
+#: tron.cpp:369
+#, kde-format
+msgid ""
+"The game starts when each player has pressed one of their direction keys!"
+msgstr "Har bir öyinçi öz yönaliş tugmalaridan birini bosganda öyin boşlanadi!"
+
+#: tron.cpp:372
+#, kde-format
+msgid "Press any of your direction keys to start!"
+msgstr "Boşlaş uçun istalgan yönaliş tugmangizni bosing!"
