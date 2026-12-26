@@ -5,13 +5,14 @@
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # Maris Nartiss <maris.kde@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ktron\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-09-09 14:56+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -65,7 +66,7 @@ msgstr "Spēles tips:"
 #: general.ui:70
 #, kde-format
 msgid "Behavior"
-msgstr "Izturēšanās"
+msgstr "Uzvedība"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AcceleratorBlocked)
 #: general.ui:76
@@ -83,7 +84,7 @@ msgstr "Spēlētāju vārdi"
 #: general.ui:98
 #, kde-format
 msgid "Right player / KSnake mode:"
-msgstr "Spēlētājs pa labi/ „KSnake“ režīms:"
+msgstr "Spēlētājs pa labi / „KSnake“ režīms:"
 
 #. i18n: ectx: property (text), widget (QLabel, namePlayer2Label)
 #: general.ui:108
@@ -149,19 +150,19 @@ msgstr "Spēlētājs pa labi / „KSnake“ režīms: augšup"
 #, kde-format
 msgctxt "@action"
 msgid "Right Player / KSnake mode: Down"
-msgstr "Spēlētājs pa labi/ „KSnake“ režīms: lejup"
+msgstr "Spēlētājs pa labi / „KSnake“ režīms: lejup"
 
 #: ktron.cpp:76
 #, kde-format
 msgctxt "@action"
 msgid "Right Player / KSnake mode: Right"
-msgstr "Spēlētājs pa labi/ „KSnake“ režīms: pa labi"
+msgstr "Spēlētājs pa labi / „KSnake“ režīms: pa labi"
 
 #: ktron.cpp:82
 #, kde-format
 msgctxt "@action"
 msgid "Right Player / KSnake mode: Left"
-msgstr "Spēlētājs pa labi/ „KSnake“ režīms: pa kreisi"
+msgstr "Spēlētājs pa labi / „KSnake“ režīms: pa kreisi"
 
 #: ktron.cpp:88
 #, kde-format
@@ -242,7 +243,7 @@ msgstr "Spēlētājs pa kreisi:"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: ktron.cpp:263
 #, kde-format
@@ -270,12 +271,12 @@ msgid ""
 "Parts of the algorithms for the computer player are from\n"
 "xtron-1.1 by Rhett D. Jacobs <rhett@hotel.canberra.edu.au>"
 msgstr ""
-"(c) 1998—2000, Matthias Kiefer\n"
+"(c) 1998–2000, Matthias Kiefer\n"
 "(c) 2005, Benjamin Meyer\n"
-"(c) 2008—2009, Stas Verberkt\n"
+"(c) 2008–2009, Stas Verberkt\n"
 "\n"
 "Daļa algoritmu datora spēlētājam ir no\n"
-"„xtron-1.1“, kā autors ir Rhett D. Jacobs <rhett@hotel.canberra.edu.au>"
+"„xtron-1.1“, kura autors ir Rhett D. Jacobs <rhett@hotel.canberra.edu.au>"
 
 #: main.cpp:63
 #, kde-format
@@ -343,16 +344,17 @@ msgstr[2] "%1 punktu"
 #, kde-format
 msgid "The game ended with 1 point."
 msgid_plural "The game ended with %1 points."
-msgstr[0] "„KSnake“ spēle beidzās ar %1 punktu"
-msgstr[1] "„KSnake“ spēle beidzās ar %1 punktiem"
-msgstr[2] "„KSnake“ spēle beidzās ar %1 punktiem"
+msgstr[0] "„KSnake“ spēle beidzās ar %1 punktu."
+msgstr[1] "„KSnake“ spēle beidzās ar %1 punktiem."
+msgstr[2] "„KSnake“ spēle beidzās ar %1 punktiem."
 
 #: tron.cpp:369
 #, kde-format
 msgid ""
 "The game starts when each player has pressed one of their direction keys!"
 msgstr ""
-"Spēle sākas, kad viens no spēlētājiem nospiež kādu no virziena taustiņiem!"
+"Spēle sākas, kad katrs spēlētājs ir nospiedis kādu no saviem virziena "
+"taustiņiem!"
 
 #: tron.cpp:372
 #, kde-format
