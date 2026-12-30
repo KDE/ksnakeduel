@@ -317,8 +317,8 @@ msgstr "%1-öyinçi"
 #, kde-format
 msgid "%1 has won versus %2 with %4 versus %3 point!"
 msgid_plural "%1 has won versus %2 with %4 versus %3 points!"
-msgstr[0] "%1 %2 ga qarşi %3 ga %4 ball bilan ğalaba qozondi!"
-msgstr[1] "%1 %2 ga qarşi %3 ga %4 ball bilan ğalaba qozondi!"
+msgstr[0] "%1 %2 ga qarşi %4 ga %3 ball bilan ğalaba qozondi!"
+msgstr[1] "%1 %2 ga qarşi %4 ga %3 ball bilan ğalaba qozondi!"
 
 #: tron.cpp:354
 #, kde-format
